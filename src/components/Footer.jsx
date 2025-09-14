@@ -47,7 +47,7 @@ export default function Footer () {
             Este sitio web utiliza cookies para mejorar su experiencia. Si continúa navegando se entenderá que otorgó su consentimiento para el uso de dichas cookies, si desea obtener más información consulte nuestro{' '}
           </p>
           <a
-            href="/aviso_privacidad.pdf"
+            href="/avisodeprivacidad"
             className="underline"
           >
               Aviso de Privacidad.

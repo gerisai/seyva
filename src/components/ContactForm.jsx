@@ -74,7 +74,7 @@ export default function ContactForm({ fields }) {
             <label htmlFor="privacy" className="ml-2 sm:text-2xl">
               He leído y acepto el{" "}
               <a
-                href="/aviso_privacidad.pdf"
+                href="/avisodeprivacidad"
                 className="text-blue underline required-label"
               >
                 aviso de privacidad
