@@ -5,10 +5,15 @@ import Image from "next/image";
 import { useRouter } from 'next/navigation'
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Button from "./Button";
+import { useSwipeable } from 'react-swipeable';
 
 export default function ImageCarousel({ slides, intervalTime = 3000 }) {
   const router = useRouter()
   const [current, setCurrent] = useState(0);
+
+  const handlers = useSwipeable({
+    onSwiped: ({ dir }) => dir === "Right" ? prevSlide() : nextSlide()
+  });
 
   const prevSlide = () => {
     setCurrent((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
@@ -27,7 +32,7 @@ export default function ImageCarousel({ slides, intervalTime = 3000 }) {
   }, [slides.length, intervalTime])
 
   return (
-    <div className="w-full h-126 relative">
+    <div {...handlers} className="w-full h-126 relative">
       {/* Slides */}
       { slides.map((slide, index) => (
         <div

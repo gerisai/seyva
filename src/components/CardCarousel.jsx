@@ -4,11 +4,16 @@ import JumboCard from "./JumboCard"
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { useRouter } from 'next/navigation'
+import { useSwipeable } from 'react-swipeable';
 
 export default function CardCarousel({ slides }) {
   const router = useRouter()
   const [activeIndex, setActiveIndex] = useState(0);
   const total = slides.length;
+
+  const handlers = useSwipeable({
+    onSwiped: ({ dir }) => dir === "Right" ? prevSlide() : nextSlide()
+  });
 
   const nextSlide = () => setActiveIndex((prev) => (prev + 1) % total);
   const prevSlide = () => setActiveIndex((prev) => (prev - 1 + total) % total);
@@ -27,7 +32,7 @@ export default function CardCarousel({ slides }) {
   };
 
   return (
-    <div className="flex flex-col items-center relative">
+    <div {...handlers} className="flex flex-col items-center relative">
       <div className="w-max overflow-hidden
         xl:h-160
         lg:h-140
