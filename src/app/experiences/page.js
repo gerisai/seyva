@@ -39,7 +39,7 @@ export default function Home() {
           <ProgramCard key={index} {...program} />
         ))}
       </HorizontalScrollable>
-      <div className="flex flex-col items-center">
+      {/* <div className="flex flex-col items-center">
       <h1 className="pt-30 text-gray text-center font-bold 
         lg:text-7xl
         md:text-6xl
@@ -53,7 +53,7 @@ export default function Home() {
         <PublicFileCard key={index} {...card}/>
       ))}
       </div>
-      </div>
+      </div> */}
       <div className="py-20">
       <Quote {...quotes['nelsonMandela']}/>
       </div>
