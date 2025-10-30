@@ -26,17 +26,15 @@ export default function Home() {
         </div>
         <Paragraph title="Misión">
           <p className="text-xl xs:text-center lg:text-start text-gray-800">
-          Contribuir al bienestar <strong>integral de personas y comunidades en situación de vulnerabilidad</strong>,
-          brindando apoyo asistencial en salud, alimentación, vivienda, educación, orientación jurídica
-          y desarrollo comunitario, con especial énfasis en los <strong>pueblos indígenas, afromexicanos 
-          y grupos históricamente marginados</strong>, a través de acciones humanitarias dignas, inclusivas y sostenibles.
+          <strong>Transformar la vida de personas y comunidades en situaciones vulnerables</strong>,
+          mediante el desarrollo de <strong>programas sociales enfocados en materia de salud, eduación, vivienda y alimentación</strong>, 
+          creando oportunidades para su integración y desarrollo dentro de la sociedad.
           </p>
         </Paragraph>
         <Paragraph title="Visión">
           <p className="text-xl xs:text-center lg:text-start text-gray-800">
-          Ser una fundación referente a nivel nacional por su <strong>compromiso social</strong>, impacto tangible y cercanía 
-          con las comunidades que más lo necesitan, generando <strong>esperanza, equidad y desarrollo</strong> en cada intervención, 
-          con un enfoque incluyente y culturalmente sensible.
+          <strong>Ser reconocidos por nuestros donantes, comunidades y sociedad en general</strong> como una fundación transparente, justa, honesta, <strong>cuyo personal pone el corazón por delante para transformar la vida de las personas y comunidades en situación de vulnerabilidad</strong>, 
+          dándoles una oportunidad para reintegrarse y desarrollarse dentro de la sociedad.
           </p>
         </Paragraph>
         <Paragraph title="Objetivo">
