@@ -7,7 +7,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import Button from "./Button";
 import { useSwipeable } from 'react-swipeable';
 
-export default function ImageCarousel({ slides, intervalTime = 3000 }) {
+export default function ImageCarousel({ slides, intervalTime = 7000 }) {
   const router = useRouter()
   const [current, setCurrent] = useState(0);
 
