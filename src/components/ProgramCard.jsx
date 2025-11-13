@@ -2,6 +2,7 @@
 
 import PropTypes from 'prop-types';
 import Image from 'next/image';
+import { useRouter } from "next/navigation"
 import Button from '@/components/Button';
 
 export default function ProgramCard({
@@ -11,9 +12,10 @@ export default function ProgramCard({
   buttonText,
   lineClasses,
   buttonClasses,
-  buttonClick,
+  route,
   inline = true
 }) {
+  const router = useRouter()
   return (
     <div className="flex-shrink-0 overflow-hidden rounded-2xl
       2xl:w-100
@@ -56,7 +58,7 @@ export default function ProgramCard({
         <div className="flex items-center justify-between mt-6 gap-6"> 
           <div className={`h-2 w-3/4 rounded-full ${lineClasses}`} /> 
           <Button
-            onClick={buttonClick}
+            onClick={() => router.push(route)}
             additionalClasses={`text-white text-nowrap rounded-full flex items-center justify-center ${buttonClasses}
               lg:px-6 lg:py-4
               md:px-4 md:py-2
