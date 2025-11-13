@@ -59,7 +59,7 @@ export default async function Page({ params }) {
           md:text-5xl
           xs:text-2xl
         `}>
-          Programa "{program.name}"
+          Programa &quot;{program.name}&quot;
         </h1>
         <div className="flex flex-col gap-4"> {/* Paragraph  */}
           <h2 className={`font-bold text-${program.color}
