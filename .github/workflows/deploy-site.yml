@@ -37,3 +37,9 @@ jobs:
         id: s3-push
         run: |
           aws s3 sync dist s3://seyva-static-site
+
+      - name: Invalidate Cloud Front distribution
+        id: cf-invalidate
+        run: |
+          distro_id=$(aws cloudfront list-distributions --query 'DistributionList.Items[?Comment == `SEyVA CF distribution`].Id' --output text)
+          aws cloudfront create-invalidation --distribution-id $distro_id --paths "/*"

@@ -283,6 +283,7 @@ export const programs = [
     description: "Objetivo: Brindar atención médica integral y gratuita a personas con enfermedades crónicas en comunidades vulnerables.",
     lineClasses: 'bg-green', 
     buttonText: 'Leer más',
+    route: '/programs/health',
     buttonClasses: 'bg-green'
   },
   {
@@ -291,6 +292,7 @@ export const programs = [
     description: "Garantizar el acceso a la educación secundaria y superior para jóvenes en situación de pobreza.",
     lineClasses: 'bg-orange', 
     buttonText: 'Leer más',
+    route: '/programs/education',
     buttonClasses: 'bg-orange'
   },
   {
@@ -299,6 +301,7 @@ export const programs = [
     description: "Mejorar las condiciones de vivienda de familias en zonas marginadas.",
     lineClasses: 'bg-purple', 
     buttonText: 'Leer más',
+    route: '/programs/house',
     buttonClasses: 'bg-purple'
   },
   {
@@ -307,6 +310,7 @@ export const programs = [
     description: "Combatir la desnutrición infantil y la inseguridad alimentaria en comunidades rurales.",
     lineClasses: 'bg-pink', 
     buttonText: 'Leer más',
+    route: '/programs/feed',
     buttonClasses: 'bg-pink'
   }
 ]
@@ -580,3 +584,129 @@ export const quotes = {
     author:"Nelson Mandela"
   }
 };
+export const programsDossier = {
+  health: {
+    title: "Salud para vivir con dignidad",
+    subtitle: "Cuidamos lo más valioso: la vida.",
+    headerImage: `${baseAssetsUrl}/vida-sana.jpg`,
+    name: "Sembrando bienestar",
+    objective: `Fortalecer la salud integral de las comunidades en situación de vulnerabilidad mediante la prestación de servicios de atención médica primaria, el apoyo para cirugías menores, la entrega de insumos y equipos de salud, así como la realización de campañas de detección oportuna de enfermedades y acciones de educación en prevención y autocuidado, contribuyendo a una atención integral que eleve la calidad de vida y el bienestar de quienes más lo necesitan.`,
+    color: "green",
+    logo: "/SEYVA_LOGO_S.png",
+    activities: [
+      {
+        name: "Atención médica básica",
+        description: "Consultas, análisis, diagnósticos, etc. Cirugías: Urgentes, necesarias para una vida digna.",
+        logo: "/icons/salud/stethoscope.svg"
+      },
+      {
+        name: "Insumos médicos",
+        description: "Especializados, escasos, de difícil acceso, tratamientos prescritos necesarios para una vida digna, etc.",
+        logo: "/icons/salud/medication.svg"
+      },
+      {
+        name: "Bienes",
+        description: "Prótesis, Oxígeno, sillas de ruedas, etc.",
+        logo: "/icons/salud/wheel_chair.svg"
+      },
+      {
+        name: "Laboratorio Social",
+        description: "Pláticas de salud, nutrición, salud mental, educación sexual, planificación familiar, brigadas multidisciplinarias, etc.",
+        logo: "/icons/salud/lab.svg"
+      }
+    ]
+  },
+  education: {
+    title: "Eduación que transforma vidas",
+    subtitle: "Creemos en el poder del conocimiento.",
+    headerImage: `${baseAssetsUrl}/puertas-abiertas.jpg`,
+    name: "Educar para Crecer",
+    objective: `Impulsar el acceso, permanencia y éxito escolar de niñas, niños, adolescentes y jóvenes en situación de vulnerabilidad, mediante apoyos integrales que incluyan bienes, insumos, becas, hospedaje, capacitación, tutorías y actividades extracurriculares, con la convicción de que la educación es una herramienta esencial de transformación social que abre oportunidades, fortalece sueños y construye un futuro más justo y equitativo.`,
+    color: "orange",
+    logo: "/SEYVA_LOGO_E.png",
+    activities: [
+      {
+        name: "Apoyos adicionales",
+        description: "Transporte, alimentación escolar, etc",
+        logo: "/icons/educacion/book.svg"
+      },
+      {
+        name: "Donaciones",
+        description: "Bienes muebles, inmuebles, equipo de cómputo, útiles escolares, etc.",
+        logo: "/icons/educacion/pencil.svg"
+      },
+      {
+        name: "Becas",
+        description: "Inscripciones, colegiaturas, etc.",
+        logo: "/icons/educacion/mortarboard.svg"
+      },
+      {
+        name: "Laboratorio Social",
+        description: "Tutorías, talleres, círculos de lectura, refuerzo académico y capacitación comunitaria.",
+        logo: "/icons/educacion/school_lab.svg"
+      }
+    ]
+  },
+  house: {
+    title: "Vivienda que brinda esperanza",
+    subtitle: "Un hogar digno es el inicio de una nueva historia.",
+    headerImage: `${baseAssetsUrl}/techo-firme.jpg`,
+    name: "Sueños que se Habitan",
+    objective: `Promover el acceso a una vivienda segura, saludable y adecuada para personas y comunidades en situación de vulnerabilidad, mediante la construcción, rehabilitación y mejora de espacios habitacionales, así como la gestión de apoyos de hospedaje, materiales y asesoría técnica especializada, que fortalezcan la calidad de vida, garanticen una vida digna y favorezcan el arraigo comunitario. En el caso de estudiantes, impulsar el acceso a espacios de vivienda y hospedaje que faciliten su permanencia y desarrollo escolar.`,
+    color: "purple",
+    logo: "/SEYVA_LOGO_V.png",
+    activities: [
+      {
+        name: "Remodelación",
+        description: "Reparación de servicios básicos, daños estructurales, ampliación, etc.",
+        logo: "/icons/vivienda/painter.svg"
+      },
+      {
+        name: "Apoyos de alojamiento",
+        description: "Estancia temporal, residencia, hospedaje, etc.",
+        logo: "/icons/vivienda/house.svg"
+      },
+      {
+        name: "Donaciones",
+        description: "Materiales, muebles, inmuebles, insumos, etc.",
+        logo: "/icons/vivienda/doors.svg"
+      },
+      {
+        name: "Laboratorio Social",
+        description: "Talleres comunitarios, asesorías técnicas y proyectos emergentes de mejora habitacional.",
+        logo: "/icons/vivienda/hammer.svg"
+      }
+    ]
+  },
+  feed: {
+    title: "Alimentación que nutre futuro",
+    subtitle: "Nutrir es sembrar esperanza.",
+    headerImage: `${baseAssetsUrl}/mesa-llena.jpg`,
+    name: "Nutriendo Esperanza",
+    objective: `Trabajar para que ningún estudiante ni familia tenga que enfrentar hambre. A través de la entrega solidaria de alimentos, la creación de comedores comunitarios y el apoyo de comercios locales que se suman a nuestra causa, llevamos nutrición y energía a quienes más lo necesitan. Con estas acciones no solo reducimos el hambre y prevenimos la desnutrición, también sembramos hábitos saludables, fortalecemos sueños y abrimos caminos hacia un futuro más digno y lleno de oportunidades.”`,
+    color: "pink",
+    logo: "/SEYVA_LOGO_A.png",
+    activities: [
+      {
+        name: "Apoyos Básicos",
+        description: "Despensas familiares, raciones individuales, vales de alimentos, etc.",
+        logo: "/icons/alimentacion/family.svg"
+      },
+      {
+        name: "Programas nutricionales",
+        description: "Para niños, estudiantes, embarazadas y adultos mayores en situación de vulnerabilidad.",
+        logo: "/icons/alimentacion/nutrition.svg"
+      },
+      {
+        name: "Comedores comunitarios solidarios",
+        description: "Para niños, estudiantes, embarazadas y adultos mayores en situación de vulnerabilidad.",
+        logo: "/icons/alimentacion/group.svg"
+      },
+      {
+        name: "Laboratorio Social",
+        description: "Huertos escolares, proyectos productivos sustentables, jornadas alimentarias en comunidades vulnerables, etc.",
+        logo: "/icons/alimentacion/hands.svg"
+      }
+    ]
+  }
+}
