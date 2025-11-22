@@ -65,7 +65,7 @@ export default function StoryCard({
                 ">
                     {caseTitle}
                 </h2>
-                <p className="text-black text-justify md:text-xl sm:text-sm xs:text-xs">
+                <p className="whitespace-pre-line text-black text-justify md:text-xl sm:text-sm xs:text-xs">
                     {caseDescription}
                 </p>
             </div>

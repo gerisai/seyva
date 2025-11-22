@@ -18,33 +18,26 @@ resource "aws_s3_bucket" "media_assets" {
   bucket = "${local.project_name}-media-assets"
 }
 
-resource "aws_s3_bucket_public_access_block" "media_assets" {
+resource "aws_s3_bucket_ownership_controls" "media_bucket_owner" {
   bucket = aws_s3_bucket.media_assets.id
-
-  block_public_acls       = false
-  block_public_policy     = false
-  ignore_public_acls      = false
-  restrict_public_buckets = false
-}
-
-data "aws_iam_policy_document" "allow_public_read" {
-  statement {
-    principals {
-      type        = "*"
-      identifiers = ["*"]
-    }
-
-    actions = [
-      "s3:GetObject"
-    ]
-
-    resources = [
-      "${aws_s3_bucket.media_assets.arn}/*",
-    ]
+  rule {
+    object_ownership = "BucketOwnerPreferred"
   }
 }
 
-resource "aws_s3_bucket_policy" "allow_public_access" {
+resource "aws_s3_bucket_policy" "media_cf_access" {
   bucket = aws_s3_bucket.media_assets.id
-  policy = data.aws_iam_policy_document.allow_public_read.json
+  policy = data.aws_iam_policy_document.media_bucket_policy.json
+}
+
+resource "aws_s3_bucket_cors_configuration" "media" {
+  bucket = aws_s3_bucket.media_assets.id
+
+  cors_rule {
+    allowed_headers = ["*"]
+    allowed_methods = ["HEAD", "GET"]
+    allowed_origins = ["https://${local.domain_name}", "https://${local.domain_name_alt}"]
+    expose_headers  = ["ETag"]
+    max_age_seconds = 3000
+  }
 }

@@ -1,8 +1,9 @@
 locals {
-  project_name    = "seyva"
-  name            = "SEyVA"
-  domain_name     = "seyva.mx"
-  domain_name_alt = "www.seyva.mx"
+  project_name      = "seyva"
+  name              = "SEyVA"
+  domain_name       = "seyva.mx"
+  domain_name_alt   = "www.seyva.mx"
+  media_domain_name = "media.seyva.mx"
   mail_records = {
     mx = {
       name = ""

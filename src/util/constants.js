@@ -1,4 +1,4 @@
-export const baseAssetsUrl = 'https://seyva-media-assets.s3.us-west-2.amazonaws.com'
+export const baseAssetsUrl = 'https://media.seyva.mx'
 export const headerLinks = [
   { text: 'Inicio', href: '/' },
   { text: 'Experiencias', href: '/experiences' },
@@ -75,51 +75,52 @@ export const headerWords = [
 export const jumboSlides = [
   {
     name: 'alivio-al-alma',
-    image: `${baseAssetsUrl}/alivio-al-alma.png`,
+    image: `${baseAssetsUrl}/caso-salud.png`,
     icon: '/white_health.svg',
     title: 'Alivio al Alma',
     description: (
     <div>
-      <p className="md:text-xl leading-relaxed">Obtener apoyo para la cirugía para la remover lipomas; uno en región pectoral izquierda y dos más en reglón dorsal</p>
+      <p className="md:text-xl leading-relaxed">Cirugía para la remoción de lipomas / abscesos en región pectoral y dorsal</p>
     </div>),
     buttonText: 'Conoce más',
     cardClasses: 'bg-green',
     buttonClasses: 'bg-green md:text-3xl xs:text-xl'
   },
   {
-    name: 'suenos-que-estudian',
-    image: `${baseAssetsUrl}/suenos-que-estudian.png`,
+    name: 'aprender-para-crecer',
+    image: `${baseAssetsUrl}/caso-educacion.png`,
     icon: '/white_education.svg',
-    title: 'Sueños que Estudian',
+    title: 'Aprender para crecer',
     description: (
     <div>
-      <p className="md:text-xl leading-relaxed">Obtener apoyo para la cirugía para la remover lipomas; uno en región pectoral izquierda y dos más en reglón dorsal</p> 
+      <p className="md:text-xl leading-relaxed">Equipamiento escolar para la Escuela Primaria Rural “Lázaro Cárdenas”en la comunidad de Tlajocotla, Municipio de Teloloapan, Gro.
+      </p> 
     </div>),
     buttonText: 'Conoce más',
     cardClasses: 'bg-orange',
     buttonClasses: 'bg-orange md:text-3xl xs:text-xl'
   },
   {
-    name: 'techo-con-esperanza',
-    image: `${baseAssetsUrl}/un-techo-con-esperanza.png`,
+    name: 'un-hogar-para-sonar',
+    image: `${baseAssetsUrl}/caso-vivienda.png`,
     icon: '/white_house.svg',
-    title: 'Un Techo con Esperanza',
+    title: 'Un Hogar para soñar',
     description: (
     <div>
-      <p className="md:text-xl leading-relaxed">Obtener apoyo para la cirugía para la remover lipomas; uno en región pectoral izquierda y dos más en reglón dorsal</p> 
+      <p className="md:text-xl leading-relaxed">Remodelación de la Casa del Estudiante Guerrerense en la CDMX</p> 
     </div>),
     buttonText: 'Conoce más',
     cardClasses: 'bg-purple',
     buttonClasses: 'bg-purple md:text-3xl xs:text-xl'
   },
   {
-    name: 'pan-para-hoy-y-manana',
-    image: `${baseAssetsUrl}/pan-para-hoy-y-manana.png`,
+    name: 'nutrir-para-avanzar',
+    image: `${baseAssetsUrl}/caso-alimentacion.png`,
     icon: '/white_feed.svg',
-    title: 'Pan para Hoy y Mañana',
+    title: 'Nutrir para avanzar',
     description: (
     <div>
-      <p className="md:text-xl leading-relaxed">Obtener apoyo para la cirugía para la remover lipomas; uno en región pectoral izquierda y dos más en reglón dorsal</p> 
+      <p className="md:text-xl leading-relaxed">Acuerdo solidario para otorgar alimentos a estudiantes guerrerenses en la CDMX</p> 
     </div>),
     buttonText: 'Conoce más',
     cardClasses: 'bg-pink',
@@ -317,29 +318,62 @@ export const programs = [
 export const stories = [
   {
     name: 'alivio-al-alma',
-    image: `${baseAssetsUrl}/story-green.png`,
+    image: `${baseAssetsUrl}/caso-salud.png`,
     header: "Alivio al Alma",
     date: "Ciudad de México a 25 de marzo de 2025.",
     caseTitle: "Historia del Caso",
-    caseDescription:"Adolfo es un joven Ingeniero Civil del Instituto Politécnico Nacional, el cual presenta el crecimiento de un abseso de grasa en el pectoral izquierdo asi como el crecimiento de dos absesos en la parte dorsal de su espalda, el cual ha ido creciendo y con ello sus complicaciones.",
+    caseDescription: `Un ingeniero civil egresado del Instituto Politécnico Nacional acudió a Fundación Seyva, A.C. en busca de apoyo, después de que le fueran detectados tres abscesos en la región pectoral izquierda y dos más en la parte dorsal de la espalda.
+
+    Con el paso del tiempo, estas lesiones comenzaron a incrementar su tamaño, provocándole molestias físicas, limitación en su movilidad, problemas para descansar y preocupación constante por las complicaciones que pudieran presentarse.
+
+    A pesar de contar con diagnóstico médico, el paciente no tenía los recursos necesarios para costear la cirugía y el tratamiento integral que requería.`,
     supportDetails: (
     <>
       <div className="mb-4">
         <p className="text-green font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Solicitud</p>
-        <p className="text-black font-normal sm:text-xl">Obtener apoyo para la cirugía para la remover los lipomas</p>
+        <div className="text-black font-normal sm:text-xl text-left">
+          <p>
+            El beneficiario solicitó apoyo económico para realizarse la cirugía de extracción de lipomas/abscesos, incluyendo:
+          </p>
+          <ul className="list-disc list-inside">
+            <li>Valoración médica especializada</li>
+            <li>Material quirúrgico</li>
+            <li>Procedimiento de remoción</li>
+            <li>Acompañamiento postoperatorio</li>
+          </ul>
+          <br/>
+          <p>
+            Fundación Seyva analizó el caso, verificó la necesidad médica y autorizó la intervención como parte de su compromiso con la salud y el bienestar de las personas.
+          </p>
+        </div>
       </div>
       <div className="mb-4">
-        <p className="text-green font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Cotización Quirurjica</p>
-        <p className="text-black font-normal sm:text-xl">La cotización quedo a cargo de la Medica Ginecoobstreticia</p>
+        <p className="text-green font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Forma de apoyo</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+            Fundación Seyva cubrió el monto total del procedimiento quirúrgico, asegurando que el paciente recibiera atención oportuna, digna y profesional.
+          </p>
+          <br/>
+          Este apoyo incluyó: 
+          <ul className="list-disc list-inside">
+            <li>Gestión y canalización médica</li>
+            <li>Financiamiento del procedimiento</li>
+            <li>Seguimiento y acompañamiento durante la recuperación</li>
+          </ul>
+        </div>
       </div>
       <div className="md:px-10">
-        <p className="text-green font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl md:mb-8 lg:mt-16 md:mt-12 sm:mt-8 xs:mt-6">Testimonio</p>
-        <p className="text-black font-normal md:text-xl xs:text-xs md:text-center">
-          &quot;Antes, cuando llovía, teníamos que poner cubetas por todo el cuarto. El techo<br />
-          se estaba cayendo, y el piso era pura tierra. Mis hijos se enfermaban seguido por<br />
-          la humedad. Ahora gracias al apoyo de la fundación, tenemos un techo seguro <br />
-          y un piso firme. Ya no tenemos miedo cuando llueve. Dormimos tranquilos.<br />
-          Nos devolvieron la paz en nuestra casa&quot;
+        <p className="text-green font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl md:mb-8 lg:mt-16 md:mt-12 sm:mt-8 xs:mt-6">Testimonio del beneficiario</p>
+        <p className="text-left italic text-black md:text-xl xs:text-xs">
+          &quot;Durante varios años viví con tres lipomas o abscesos en el pectoral izquierdo y otros dos en la parte dorsal de mi espalda. Además del dolor y las molestias constantes, lo más difícil era la preocupación: cada día me preguntaba si mi condición empeoraría o si algún día podría recibir la atención médica que necesitaba.
+          <br/><br/>
+          Gracias a la ayuda de Fundación Seyva, A.C., por fin tuve la oportunidad de ser valorado, atendido y sometido al procedimiento quirúrgico necesario para retirar estas lesiones. El apoyo incluyó desde los estudios médicos, los materiales quirúrgicos y el acompañamiento durante todo el proceso.
+          <br/><br/>
+          Hoy puedo decir que mi salud ha mejorado notablemente. Ya no vivo con dolor, puedo moverme con libertad, descansar mejor y retomar mis actividades con tranquilidad. Pero lo más valioso es la esperanza que recuperé.
+          <br/><br/>
+          Agradezco profundamente a Fundación Seyva, A.C. por su generosidad, compromiso y calidad humana. No solo me ayudaron a sanar físicamente, sino que me devolvieron la confianza y la seguridad para seguir adelante.
+          <br/><br/>
+          Estoy seguro de que el trabajo de esta Fundación cambia vidas. Yo soy testimonio de ello.&quot;
         </p>
       </div>
     </>
@@ -351,30 +385,66 @@ export const stories = [
     textClass: 'text-green'
   },
   {
-    name: 'suenos-que-estudian',
-    image: `${baseAssetsUrl}/story-orange.png`,
-    header: "Sueños que estudian",
+    name: 'aprender-para-crecer',
+    image: `${baseAssetsUrl}/caso-educacion.png`,
+    header: "Aprender para crecer",
     date: "Ciudad de México a 25 de marzo de 2025.",
-    caseTitle:"Historia del Caso",
-    caseDescription:"Adolfo es un joven Ingeniero Civil del Instituto Politécnico Nacional, el cual presenta el crecimiento de un abseso de grasa en el pectoral izquierdo asi como el crecimiento de dos absesos en la parte dorsal de su espalda, el cual ha ido creciendo y con ello sus complicaciones.",
+    caseTitle: "Historia del Caso",
+    caseDescription: `La Escuela Primaria Rural “Lázaro Cárdenas”, ubicada en la comunidad de Tlajocotla, Municipio de Teloloapan en Guerrero, enfrentaba desde hace varios años una profunda carencia de mobiliario y equipo educativo. Sus aulas operaban con butacas deterioradas o insuficientes, herramientas tecnológicas obsoletas y recursos limitados para la enseñanza diaria.
+    
+    Esta situación afectaba directamente el aprendizaje de niñas y niños que, pese a su esfuerzo y entusiasmo, no contaban con las condiciones básicas para recibir una educación de calidad. Las y los docentes también manifestaban dificultades para realizar actividades formativas, proyectos académicos y dinámicas de trabajo colaborativo por falta de equipo esencial.
+
+    Ante estas necesidades, la institución se acercó a Fundación Seyva, A.C., buscando apoyo para mejorar el entorno escolar y brindar a su comunidad estudiantil un espacio digno, seguro y funcional.
+    `,
     supportDetails: (
     <>
       <div className="mb-4">
         <p className="text-orange font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Solicitud</p>
-        <p className="text-black font-normal sm:text-xl">Obtener apoyo para la cirugía para la remover los lipomas</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+          La escuela solicitó apoyo para fortalecer su infraestructura educativa mediante:
+          </p>
+          <ul className="list-disc list-inside">
+            <li>120 butacas nuevas para estudiantes</li>
+            <li>2 impresoras </li>
+            <li>1 proyector</li>
+            <li>2 laptops</li>
+            <li>1 pantalla para proyección</li>
+          </ul>
+          <br/>
+          <p>
+          Estos insumos permitirían renovar sus salones, facilitar el trabajo docente y fomentar el uso de herramientas tecnológicas que abran nuevas oportunidades de aprendizaje.
+          <br/><br/>
+          Fundación Seyva analizó el caso, verificó las condiciones de la institución y autorizó la entrega completa del equipamiento como parte de su compromiso con la educación en comunidades vulnerables.
+          </p>
+        </div>
       </div>
       <div className="mb-4">
-        <p className="text-orange font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Cotización Quirurjica</p>
-        <p className="text-black font-normal sm:text-xl">La cotización quedo a cargo de la Medica Ginecoobstreticia</p>
+        <p className="text-orange font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Forma de apoyo</p>
+        <p className="text-left text-black font-normal sm:text-xl">
+        Fundación Seyva realizó la donación del equipo completo solicitado, asegurando que la escuela pudiera ofrecer un entorno más adecuado para el aprendizaje.
+        <br/><br/>
+        El apoyo incluyó:
+        <ul className="list-disc list-inside">
+            <li>Adquisición de mobiliario y equipo</li>
+            <li>Traslado y entrega directa en la institución</li>
+            <li>Supervisión de instalación y funcionalidad del material</li>
+            <li>Acompañamiento con el personal docente para su aprovechamiento</li>
+        </ul>
+        <br/>
+        Esta acción permitió mejorar significativamente las condiciones académicas, beneficiando tanto a estudiantes como a docentes.
+        </p>
       </div>
       <div className="md:px-10">
         <p className="text-orange font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl md:mb-8 lg:mt-16 md:mt-12 sm:mt-8 xs:mt-6">Testimonio</p>
-        <p className="text-black font-normal md:text-xl xs:text-xs md:text-center">
-          &quot;Antes, cuando llovía, teníamos que poner cubetas por todo el cuarto. El techo<br />
-          se estaba cayendo, y el piso era pura tierra. Mis hijos se enfermaban seguido por<br />
-          la humedad. Ahora gracias al apoyo de la fundación, tenemos un techo seguro <br />
-          y un piso firme. Ya no tenemos miedo cuando llueve. Dormimos tranquilos.<br />
-          Nos devolvieron la paz en nuestra casa&quot;
+        <p className="text-left italic text-black font-normal md:text-xl xs:text-xs">
+          &quot;Para nuestra escuela, esta donación representa un cambio profundo. Durante años trabajamos con recursos muy limitados y muchas veces improvisados. 
+          <br/><br/>
+          Hoy, gracias a Fundación Seyva, nuestros salones cuentan con butacas nuevas, herramientas tecnológicas y equipo que nos permitirá enseñar y aprender en mejores condiciones.
+          <br/><br/>
+          Nuestras niñas y niños están felices; ahora tienen un espacio más digno, más seguro y más motivador. Las laptops, el proyector y la pantalla abrirán la puerta a nuevas formas de enseñar, investigar y soñar más grande.
+          <br/><br/>
+          En nombre de toda la comunidad de Tlajocotla, agradecemos profundamente esta ayuda. Fundación Seyva no solo nos entregó equipo; nos entregó esperanza y oportunidades para construir un mejor futuro para nuestra niñez.&quot;
         </p>
       </div>
     </>
@@ -386,30 +456,74 @@ export const stories = [
     textClass: 'text-orange'
   },
   {
-    name: 'techo-con-esperanza',
-    image: `${baseAssetsUrl}/story-purple.png`,
-    header: "Un techo con Esperanza",
+    name: 'un-hogar-para-sonar',
+    image: `${baseAssetsUrl}/caso-vivienda.png`,
+    header: "Un Hogar para soñar",
     date: "Ciudad de México a 25 de marzo de 2025.",
     caseTitle:"Historia del Caso",
-    caseDescription:"Adolfo es un joven Ingeniero Civil del Instituto Politécnico Nacional, el cual presenta el crecimiento de un abseso de grasa en el pectoral izquierdo asi como el crecimiento de dos absesos en la parte dorsal de su espalda, el cual ha ido creciendo y con ello sus complicaciones.",
+    caseDescription: `La Casa del Estudiante Guerrerense en la CDMX, ha sido por décadas un espacio fundamental para que jóvenes de escasos recursos provenientes del Estado de Guerrero puedan continuar sus estudios de nivel medio superior, superior o posgrado.
+
+    Actualmente, 27 estudiantes entre mujeres y hombres habitan esta casa, la cual presentaba un deterioro considerable: habitaciones desgastadas, baños en mal estado, mobiliario insuficiente, y espacios comunes limitados tanto para estudiar como para convivir. Además, la cocina y el comedor se encontraban en condiciones que dificultaban la adecuada preparación y consumo de alimentos.
+
+    A pesar del esfuerzo y la unión de los propios jóvenes por mantener el lugar en condiciones adecuadas, las necesidades superaban sus posibilidades. Conscientes de que la vivienda digna es un factor determinante para que los estudiantes continúen y concluyan con éxito su formación profesional, decidieron buscar apoyo para transformar este espacio en un verdadero hogar estudiantil.
+
+    Ante esta situación, se acercaron a Fundación Seyva, A.C., solicitando apoyo para la remodelación integral del inmueble y así garantizar un entorno seguro, digno y adecuado para el desarrollo de la juventud guerrerense.`,
     supportDetails: (
     <>
       <div className="mb-10">
         <p className="text-purple font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Solicitud</p>
-        <p className="text-black font-normal sm:text-xl ">Obtener apoyo para la cirugía para la remover los lipomas</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+          Los estudiantes solicitaron apoyo para la remodelación y mejora integral de la Casa del Estudiante Guerrerense, incluyendo:
+          </p>
+          <ul className="list-disc list-inside">
+              <li>Renovación de habitaciones</li>
+              <li>Mejora de sanitarios y áreas de higiene</li>
+              <li>Modernización completa de la cocina y el comedor</li>
+              <li>Equipamiento con estufa, refrigerador y electrodomésticos esenciales</li>
+              <li>Optimización de espacios comunes para estudio, convivencia y alimentación</li>
+              <li>Adecuaciones para incrementar la capacidad de alojamiento</li>
+          </ul>
+          <br/>
+          <p>
+            El objetivo principal era brindar un espacio seguro y funcional para los actuales 27 residentes y, con la remodelación, ampliar la capacidad para recibir hasta 50 jóvenes guerrerenses que buscan continuar con sus estudios en la CDMX.
+            <br/><br/>
+            Fundación Seyva analizó cuidadosamente las necesidades del inmueble, la importancia social del proyecto y el impacto educativo en la comunidad beneficiada, autorizando la intervención como parte de su compromiso con el desarrollo integral de la juventud.
+          </p>
+        </div>
       </div>
       <div className="mb-10">
-        <p className="text-purple font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Renovación de espacios en la vivienda</p>
-        <p className="text-black font-normal sm:text-xl ">Se realizaron trabajos de obra en el hogar, en techo y piso.</p>
+        <p className="text-purple font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Forma de apoyo</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+          Fundación Seyva inició un proyecto integral de remodelación, orientado a transformar la Casa del Estudiante Guerrerense en un lugar digno y funcional.
+          </p>
+          <br/><br/>
+          El apoyo incluye:
+          <ul className="list-disc list-inside">
+            <li>Mano de obra especializada</li>
+            <li>Renovación de infraestructura básica</li>
+            <li>Rehabilitación de habitaciones y mobiliario</li>
+            <li>Adecuación de espacios académicos (área de estudio)</li>
+            <li>Mejora de cocina, sanitarios y áreas comunes</li>
+            <li>Optimización para ampliar la capacidad de alojamiento a 50 residentes</li>
+          </ul>
+          <br/>
+          <p>
+            Esta acción permitirá ofrecer un hogar seguro y adecuado para que más jóvenes guerrerenses desarrollen su potencial académico sin preocuparse por su vivienda.
+          </p>
+        </div>
       </div>
       <div className="md:px-10">
         <p className="text-purple font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl md:mb-8 lg:mt-16 md:mt-12 sm:mt-8 xs:mt-6">Testimonio</p>
-        <p className="text-black font-normal md:text-xl xs:text-xs md:text-center">
-          &quot;Antes, cuando llovía, teníamos que poner cubetas por todo el cuarto. El techo<br />
-          se estaba cayendo, y el piso era pura tierra. Mis hijos se enfermaban seguido por<br />
-          la humedad. Ahora gracias al apoyo de la fundación, tenemos un techo seguro <br />
-          y un piso firme. Ya no tenemos miedo cuando llueve. Dormimos tranquilos.<br />
-          Nos devolvieron la paz en nuestra casa&quot;
+        <p className="text-left italic text-black font-normal md:text-xl xs:text-xs">
+          &quot;Para nosotros, esta remodelación significa mucho más que la mejora de un edificio. La Casa del Estudiante Guerrerense en la CDMX es nuestro refugio, nuestro segundo hogar y el lugar que nos permite continuar nuestros estudios lejos de nuestras familias.
+          <br/><br/>
+          Durante años vivimos con limitaciones: habitaciones deterioradas, pocos espacios para estudiar y áreas comunes insuficientes. Hoy, gracias a Fundación Seyva, vemos un futuro distinto. Los trabajos de remodelación no solo están mejorando el lugar; están transformando nuestras oportunidades.
+          <br/><br/>
+          Con esta intervención podremos recibir a más jóvenes guerrerenses que sueñan con estudiar en la CDMX y que, como nosotros, necesitan un lugar digno para vivir y crecer.
+          <br/><br/>
+          En nombre de todos los moradores, agradecemos profundamente este gesto. Fundación Seyva está cambiando vidas, está cambiando destinos. Y nosotros somos testigos de ello&quot;
         </p>
       </div>
       </>
@@ -421,30 +535,66 @@ export const stories = [
     textClass: 'text-purple'
   },
   {
-    name: 'pan-para-hoy-y-manana',
-    image: `${baseAssetsUrl}/story-pink.png`,
-    header: "Pan para Hoy y Mañana",
+    name: 'nutrir-para-avanzar',
+    image: `${baseAssetsUrl}/caso-alimentacion.png`,
+    header: "Nutrir para avanzar",
     date: "Ciudad de México a 25 de marzo de 2025.",
-    caseTitle:"Historia del Caso",
-    caseDescription:"Adolfo es un joven Ingeniero Civil del Instituto Politécnico Nacional, el cual presenta el crecimiento de un abseso de grasa en el pectoral izquierdo asi como el crecimiento de dos absesos en la parte dorsal de su espalda, el cual ha ido creciendo y con ello sus complicaciones.",
+    caseTitle: "Historia del Caso",
+    caseDescription: `La Casa del Estudiante Guerrerense en la Ciudad de México alberga actualmente a 27 jóvenes entre mujeres y hombres provenientes de distintas regiones del estado, quienes cursan estudios de nivel medio superior, superior o posgrado en instituciones públicas de la CDMX.
+
+    Muchos de ellos provienen de familias con recursos limitados y enfrentan la dificultad de cubrir sus necesidades básicas, especialmente la alimentación diaria. El ritmo académico, los gastos escolares y los traslados constantes hacen indispensable contar con comidas suficientes, nutritivas y accesibles para mantener su salud y su rendimiento escolar en óptimas condiciones.
+
+    Ante esta situación, los propios estudiantes solicitaron apoyo a Fundación Seyva, A.C., expresando su preocupación por no contar siempre con los medios para adquirir alimentos adecuados.
+
+    Al conocer esta necesidad urgente, Fundación Seyva tomó la iniciativa de buscar aliados solidarios que quisieran sumarse a la causa. Fue así como la Fundación se acercó al propietario de una rosticería y un restaurante de mariscos ubicados en la CDMX, quien mostró gran disposición para colaborar en apoyo a los jóvenes guerrerenses.`,
     supportDetails: (
     <>
       <div className="mb-4">
         <p className="text-pink font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Solicitud</p>
-        <p className="text-black font-normal sm:text-xl ">Obtener apoyo para la cirugía para la remover los lipomas</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+          La comunidad estudiantil solicitó apoyo para garantizar acceso a alimentos de calidad, a través de un esquema que permitiera:
+          </p>
+          <ul className="list-disc list-inside">
+            <li>Entrega de comidas calientes provenientes de la rosticería</li>
+            <li>Provisión de platillos nutritivos del restaurante de mariscos</li>
+            <li>Atención a estudiantes que, por falta de recursos, no pudieran cubrir sus alimentos diarios</li>
+            <li>Apoyo directo para quienes enfrentan situaciones económicas críticas</li>
+            <li>Un sistema seguro, respetuoso y organizado para la solicitud y entrega de alimentos</li>
+          </ul>
+          <br/>
+          <p>
+          Fundación Seyva evaluó la viabilidad del apoyo y el impacto que tendría en la continuidad académica de los jóvenes, determinando que este proyecto fortalecería de manera significativa su bienestar y rendimiento escolar.
+          </p>
+        </div>
       </div>
       <div className="mb-4">
-        <p className="text-pink font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Cotización Quirurjica</p>
-        <p className="text-black font-normal sm:text-xl">La cotización quedo a cargo de la Medica Ginecoobstreticia</p>
+        <p className="text-pink font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl mb-2">Forma de apoyo</p>
+        <div className="text-left text-black font-normal sm:text-xl">
+          <p>
+          Fundación Seyva estableció un acuerdo solidario con el propietario de la rosticería y del restaurante de mariscos, mediante el cual se garantiza que los estudiantes de la Casa del Estudiante Guerrerense en la CDMX puedan recibir alimentos cuando lo necesiten. El apoyo incluye:
+          </p>
+          <ul className="list-disc list-inside">
+            <li>Coordinación para la entrega de alimentos preparados</li>
+            <li>Disponibilidad diaria o periódica según las necesidades de los jóvenes</li>
+            <li>Platillos nutritivos provenientes de ambos establecimientos</li>
+            <li>Organización interna para que los estudiantes soliciten sus comidas de manera digna y respetuosa</li>
+            <li>Supervisión de Fundación Seyva para asegurar el buen funcionamiento del acuerdo</li>
+          </ul>
+          <br/>
+          <p>
+          Este esfuerzo conjunto permite que más jóvenes guerrerenses cuenten con alimentación adecuada, un elemento esencial para su salud, su concentración y su éxito académico.
+          </p>
+        </div>
       </div>
       <div className="md:px-10">
         <p className="text-pink font-semibold lg:text-4xl md:text-3xl sm:text-2xl xs:text-xl md:mb-8 lg:mt-16 md:mt-12 sm:mt-8 xs:mt-6">Testimonio</p>
-        <p className="text-black font-normal md:text-xl xs:text-xs md:text-center">
-          &quot;Antes, cuando llovía, teníamos que poner cubetas por todo el cuarto. El techo<br />
-          se estaba cayendo, y el piso era pura tierra. Mis hijos se enfermaban seguido por<br />
-          la humedad. Ahora gracias al apoyo de la fundación, tenemos un techo seguro <br />
-          y un piso firme. Ya no tenemos miedo cuando llueve. Dormimos tranquilos.<br />
-          Nos devolvieron la paz en nuestra casa&quot;
+        <p className="text-left italic text-black font-normal md:text-xl xs:text-xs">
+          &quot;Para quienes vivimos en la Casa del Estudiante Guerrerense en la CDMX, estudiar lejos de casa implica aprender a enfrentar muchas dificultades, y una de las más grandes es garantizar nuestra alimentación diaria.En ocasiones, los recursos no alcanzan y eso afecta nuestro bienestar y nuestro rendimiento escolar.
+          <br/><br/>
+          Gracias al apoyo gestionado por Fundación, ahora tenemos acceso a comidas calientes y nutritivas cuando más lo necesitamos. Este gesto nos da tranquilidad, salud y la energía necesaria para seguir adelante.
+          <br/><br/>
+          Este acuerdo alimentario no solo nos ayuda a cubrir una necesidad básica; nos recuerda que no estamos solos. Agradecemos profundamente esta ayuda que llena nuestro plato, pero también nuestra esperanza. Fundación Seyva está transformando nuestra vida estudiantil y nos impulsa a seguir luchando por nuestros sueños&quot;
         </p>
       </div>
     </>
