@@ -44,6 +44,52 @@ export default function Home() {
           <strong>la inclusión social y la mejora</strong> continua de la calidad de vida de los sectores más desfavorecidos.
           </p>
         </Paragraph>
+        <Paragraph title="Valores">
+          <ol className="text-xl xs:text-center lg:text-start text-gray-800 list-decimal list-inside ">
+            <li><strong>Humanismo:</strong> Actuamos con empatía, respeto y cercanía hacia las personas y en las comunidades que asistimos.</li>
+            <br/>
+            <li><strong>Equidad:</strong> Priorizamos a quienes más lo necesitan, promoviendo justicia social e inclusión en todas nuestras acciones.</li>
+            <br/>
+            <li><strong>Participación:</strong> Creemos en la construcción colectiva, el trabajo comunitario y el poder del voluntariado.</li>
+            <br/>
+            <li><strong>Solidaridad:</strong> Acompañamos a cada beneficiario con empatía y compromiso genuino comprometidos con la dignidad y bienestar de las comunidades que atendemos fomentando la colaboración y el apoyo mutuo en nuestras comunidades.</li>
+            <br/>
+            <li><strong>Transparencia:</strong> Gestionamos con responsabilidad, apertura y rendición de cuentas hacia nuestros donantes, aliados y beneficiarios actuando con honestidad y claridad en todas nuestras acciones.</li>
+            <br/>
+            <li><strong>Innovación:</strong> Aplicamos soluciones creativas y adaptables al contexto para resolver problemáticas estructurales de la sociedad.</li>
+            <br/>
+            <li><strong>Integralidad:</strong> Trabajamos desde un enfoque integral, articulando salud, educación, vivienda y alimentación basados en los derechos humanos.</li>
+            <br/>
+            <li><strong>Responsabilidad:</strong> Conocer, comprender y respetar las realidades y necesidades de las personas.</li>
+            <br/>
+            <li><strong>Inclusión:</strong> Promover la igualdad de oportunidades para todos.</li>
+          </ol>
+        </Paragraph>
+        <Paragraph title="Política de calidad Fundación SEYVA">
+          <p className="text-xl xs:text-center lg:text-start text-gray-800">
+          <strong>
+            En Fundación SEYVA estamos comprometidos en apoyar a las comunidades y personas en situaciones vulnerables que confían en nosotros, mediante el desarrollo de procesos que nos permitan dar certeza a nuestros donantes y sociedad en general sobre el uso de sus recursos, transformados en programas sociales en materia de salud, educación, vivienda y alimentación.
+          </strong>
+          <br/>
+          Nos comprometemos a:
+          </p>
+          <ul className="text-xl xs:text-center lg:text-start text-gray-800 list-disc list-inside ">
+            <li><strong>Garantizar la eficacia y eficiencia </strong>en cada uno de nuestros programas, promoviendo el uso responsable de los recursos y haciendo posible un impacto positivo y duradero en la vida de quienes atendemos.</li>
+            <br/>
+            <li><strong>Fomentar la mejora continua</strong>, a través de la innovación, la capacitación constante y la revisión permanente de nuestros procesos para adaptarnos a las necesidades cambiantes de nuestras comunidades.</li>
+            <br/>
+            <li><strong>Sustentar la transparencia, honestidad y responsabilidad</strong>, fundamentales para fortalecer la confianza de nuestros aliados, benefactores y la comunidad en general.</li>
+            <br/>
+            <li><strong>Promover un enfoque humanista</strong>, poniendo siempre en el centro el respeto, la dignidad y la empatía hacia las personas y comunidades que acompañamos.</li>
+            <br/>
+            <li><strong>Impulsar una cultura organizacional</strong> basada en el compromiso, la colaboración y la solidaridad, que inspire a todo nuestro equipo a cumplir con los más altos estándares éticos y de calidad.</li>
+            <br/>
+            <li><strong>Fomentar un espacio de Innovación</strong> – Laboratorio Social para la creación y prueba de nuevas soluciones sociales, modelos y metodologías que respondan a los desafíos actuales y futuros de nuestras comunidades, utilizando la innovación como motor de transformación social y desarrollo sostenible.
+            </li>
+            <br/>
+            En la Fundación SEYVA, nuestra promesa es transformar vidas y construir un mejor futuro, actuando con compromiso social, profesionalismo y un corazón dedicado al bienestar de quienes más lo necesitan.
+          </ul>
+        </Paragraph>
         <Quote {...quotes['nelsonMandela']}/>
       </div>
       <h1 className="font-bold text-gray text-center
